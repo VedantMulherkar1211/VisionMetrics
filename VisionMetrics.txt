@@ -1,0 +1,70 @@
+VisionMetrics/											VisionMetrics
+│
+├── frontend/                 # React application
+│   ├── public/
+│   ├── src/
+│   │   ├── components/       # Reusable UI components
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Sidebar.jsx
+│   │   │   └── VideoUploader.jsx
+│   │   │
+│   │   ├── pages/            # Pages / screens
+│   │   │   ├── Login.jsx
+│   │   │   ├── Register.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   └── VideoAnalysis.jsx
+│   │   │
+│   │   ├── services/         # API calls
+│   │   │   └── api.js
+│   │   │
+│   │   ├── hooks/
+│   │   │
+│   │   ├── utils/
+│   │   │
+│   │   ├── assets/
+│   │   │
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   └── package.json
+│
+├── backend/                  # FastAPI backend
+│   ├── app/
+│   │   ├── main.py           # FastAPI entry point
+│   │   │
+│   │   ├── routes/           # API routes
+│   │   │   ├── auth_routes.py
+│   │   │   ├── video_routes.py
+│   │   │   └── analytics_routes.py
+│   │   │
+│   │   ├── controllers/      # Business logic
+│   │   │   ├── auth_controller.py
+│   │   │   ├── video_controller.py
+│   │   │   └── detection_controller.py
+│   │   │
+│   │   ├── models/           # Database models
+│   │   │   ├── user_model.py
+│   │   │   └── video_model.py
+│   │   │
+│   │   ├── services/         # AI services
+│   │   │   └── object_detection_service.py
+│   │   │
+│   │   ├── database/
+│   │   │   └── db.py
+│   │   │
+│   │   └── utils/
+│   │
+│   └── requirements.txt
+│
+├── ai-model/                 # AI model code
+│   ├── detect.py             # object detection logic
+│   ├── model_loader.py
+│   └── weights/
+│
+├── uploads/                  # uploaded videos
+│
+├── docs/                     # documentation
+│
+├── .gitignore
+├── README.md
+└── docker-compose.yml
